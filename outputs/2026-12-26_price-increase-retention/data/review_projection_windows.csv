@@ -1,0 +1,9 @@
+windows,tenure,before_pct,after_pct,gain_at_10_12m_pct,gain_at_10_24m_pct,first_month_10_is_ahead
+six months each side,under 6 months,3.28,8.01,5.88,22.93,10
+six months each side,6 to 12 months,3.41,7.98,1.7,11.01,11
+six months each side,12 to 24 months,1.21,1.97,-13.17,-4.87,30
+six months each side,over 24 months,0.88,3.77,-2.74,13.31,15
+Oct-Feb against Apr-Aug,under 6 months,3.42,9.49,12.09,32.3,8
+Oct-Feb against Apr-Aug,6 to 12 months,3.46,8.52,3.57,13.06,9
+Oct-Feb against Apr-Aug,12 to 24 months,1.42,2.04,-13.82,-5.41,30
+Oct-Feb against Apr-Aug,over 24 months,0.99,4.19,-1.18,16.71,13

@@ -1,0 +1,4 @@
+join_group,joined,ended_90d,batch_joined,batch_ended_90d,first_start,last_start,ended_90d_pct,ended_90d_pct_without_batch
+joined_at_10,1396,113,1058,87,2025-09-01,2025-11-30,8.09,7.69
+joined_at_12,756,186,0,0,2026-03-01,2026-06-26,24.6,24.6
+year_earlier,778,18,0,0,2025-03-01,2025-06-26,2.31,2.31

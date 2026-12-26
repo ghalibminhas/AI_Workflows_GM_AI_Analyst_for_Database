@@ -1,0 +1,12 @@
+segment_type,segment,before_pct,after_pct,change_pp,change_low_pp,change_high_pp,times,annual_change_pp,extra_ended,share_of_extra_pct
+tenure,under 6 months,3.28,8.01,4.73,4.01,5.45,2.44,-0.19,333.61,32.6
+tenure,6 to 12 months,3.41,7.98,4.57,3.79,5.35,2.34,-0.08,351.94,34.39
+tenure,12 to 24 months,1.21,1.97,0.76,0.37,1.15,1.63,0.09,60.76,5.94
+tenure,over 24 months,0.88,3.77,2.89,2.46,3.33,4.3,0.25,277.14,27.08
+country,US,2.12,4.47,2.34,1.91,2.78,2.1,-0.21,308.0,
+country,EU,2.01,5.64,3.63,2.96,4.3,2.81,0.07,230.58,
+country,India,2.23,5.84,3.61,2.92,4.29,2.62,0.11,230.63,
+country,Rest,2.61,5.9,3.29,2.59,3.99,2.26,0.25,211.43,
+device,iOS,1.83,4.0,2.17,1.73,2.61,2.18,0.06,247.83,
+device,Android,2.1,5.59,3.48,2.97,3.99,2.66,0.02,382.14,
+device,Web,2.76,6.34,3.58,3.0,4.16,2.3,-0.08,353.83,

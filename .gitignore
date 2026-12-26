@@ -7,5 +7,7 @@ __pycache__/
 .ruff_cache/
 outputs/*
 !outputs/.gitkeep
+!outputs/2026-12-26_price-increase-retention/
+outputs/*/page.txt
 *.env
 /data/

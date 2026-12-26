@@ -1,0 +1,73 @@
+period,plan,segment_type,segment,active_at_start,churned
+after,annual,all,all,13791,71
+after,annual,country,EU,2653,17
+after,annual,country,India,2820,18
+after,annual,country,Rest,2784,19
+after,annual,country,US,5534,17
+after,annual,device,Android,4605,25
+after,annual,device,iOS,4448,17
+after,annual,device,Web,4738,29
+after,annual,tenure,12 to 24 months,3617,14
+after,annual,tenure,6 to 12 months,3388,24
+after,annual,tenure,over 24 months,4151,15
+after,annual,tenure,under 6 months,2635,18
+after,monthly,all,all,32307,1697
+after,monthly,country,EU,6349,358
+after,monthly,country,India,6391,373
+after,monthly,country,Rest,6422,379
+after,monthly,country,US,13145,587
+after,monthly,device,Android,10974,613
+after,monthly,device,iOS,11438,457
+after,monthly,device,Web,9895,627
+after,monthly,tenure,12 to 24 months,7974,157
+after,monthly,tenure,6 to 12 months,7694,614
+after,monthly,tenure,over 24 months,9582,361
+after,monthly,tenure,under 6 months,7057,565
+before,annual,all,all,11446,59
+before,annual,country,EU,2262,13
+before,annual,country,India,2275,12
+before,annual,country,Rest,2307,10
+before,annual,country,US,4602,24
+before,annual,device,Android,3797,20
+before,annual,device,iOS,3732,12
+before,annual,device,Web,3917,27
+before,annual,tenure,12 to 24 months,3066,9
+before,annual,tenure,6 to 12 months,2027,16
+before,annual,tenure,over 24 months,2808,3
+before,annual,tenure,under 6 months,3545,31
+before,monthly,all,all,30518,677
+before,monthly,country,EU,6029,121
+before,monthly,country,India,6060,135
+before,monthly,country,Rest,6132,160
+before,monthly,country,US,12297,261
+before,monthly,device,Android,10220,215
+before,monthly,device,iOS,10554,193
+before,monthly,device,Web,9744,269
+before,monthly,tenure,12 to 24 months,7457,90
+before,monthly,tenure,6 to 12 months,5226,178
+before,monthly,tenure,over 24 months,7313,64
+before,monthly,tenure,under 6 months,10522,345
+year_earlier,annual,all,all,8002,20
+year_earlier,annual,country,EU,1584,4
+year_earlier,annual,country,India,1577,4
+year_earlier,annual,country,Rest,1664,3
+year_earlier,annual,country,US,3177,9
+year_earlier,annual,device,Android,2707,9
+year_earlier,annual,device,iOS,2525,5
+year_earlier,annual,device,Web,2770,6
+year_earlier,annual,tenure,12 to 24 months,2399,0
+year_earlier,annual,tenure,6 to 12 months,1741,11
+year_earlier,annual,tenure,over 24 months,1774,0
+year_earlier,annual,tenure,under 6 months,2088,9
+year_earlier,monthly,all,all,21266,178
+year_earlier,monthly,country,EU,4168,35
+year_earlier,monthly,country,India,4142,33
+year_earlier,monthly,country,Rest,4281,39
+year_earlier,monthly,country,US,8675,71
+year_earlier,monthly,device,Android,7061,56
+year_earlier,monthly,device,iOS,7225,56
+year_earlier,monthly,device,Web,6980,66
+year_earlier,monthly,tenure,12 to 24 months,6575,2
+year_earlier,monthly,tenure,6 to 12 months,4460,85
+year_earlier,monthly,tenure,over 24 months,4316,0
+year_earlier,monthly,tenure,under 6 months,5915,91
