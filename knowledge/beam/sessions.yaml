@@ -1,0 +1,80 @@
+table: sessions
+description: One row per user session, with its day, length and main activity. Runs from 2022-01-12 to 2026-09-26, but the last two days hold only 273 stray rows against roughly 6,600 on a normal day, so always filter session_date < DATE '2026-09-25'. This is the user-level source behind marts.user_activity_metrics and matches its dau exactly on every day. Use it to split activity by country, device, plan or activity type. It is by far the largest table, about 4.3 million rows with no index on user_id or session_date. Always aggregate in SQL with counts, averages, medians or sums, grouped by period or segment, and return only the summary. Never select individual sessions, never use SELECT * and never download the table to aggregate it in pandas.
+
+fields:
+  - name: session_id
+    type: integer
+    description: Unique identifier of the session. Primary key.
+    role: key
+
+  - name: user_id
+    type: integer
+    description: The user who had the session. Joins to users.user_id, and every session has a matching user. One user has many sessions, so count distinct user_id to count active users. 1,597 of the 31,165 users have no session at all, so start from users with a left join when inactive users matter.
+    role: key
+
+  - name: session_date
+    type: timestamp
+    description: The day of the session. Stored as a timestamp but always at midnight, so it cannot show hour of day or the order of sessions within a day. No session is dated before its user's signup day. September 2026 is a partial month.
+    role: dimension
+
+  - name: duration_minutes
+    type: integer
+    description: Length of the session in whole minutes, from 1 to 157. Skewed to the right, with a median of 7 and a mean of 10.5, so report the median for a typical session.
+    role: measure
+
+  - name: activity_type
+    type: text
+    description: Main activity of the session. One of browse, listen or read, in lower case. Holds one value per session, but a user can have sessions of several types on the same day, so active users by activity type do not add up to total active users.
+    role: dimension
+
+measures:
+  - name: sessions
+    formula: COUNT(session_id) FILTER (WHERE session_date >= period_start AND session_date < period_end)
+    description: Sessions in the period. 21,479 rows repeat another row's user, day, duration and activity type under a different session_id. With no time of day they cannot be told apart from genuine repeat sessions, so they are counted.
+
+  - name: active_users
+    formula: COUNT(DISTINCT user_id) FILTER (WHERE session_date >= period_start AND session_date < period_end)
+    description: Users with at least one session in the period. Never sum across days, months or activity types, because the same user is counted again. Over one day it equals dau, over 7 days wau and over 30 days mau in marts.user_activity_metrics. A calendar month is not always 30 days, so it can differ from mau.
+
+  - name: sessions_per_active_user
+    formula: COUNT(session_id)::numeric / COUNT(DISTINCT user_id), both over session_date >= period_start AND session_date < period_end
+    description: Average sessions per active user in the period. Depends on the length of the period, so only compare periods with the same number of days. Users in the trials table are far heavier users, with 27.0 sessions each in August 2026 against 7.1 for everyone else. They have no sessions before 2026-08-01, so split them out in any trend that crosses that date.
+
+  - name: listening_minutes
+    formula: SUM(duration_minutes) FILTER (WHERE activity_type = 'listen' AND session_date >= period_start AND session_date < period_end)
+    description: Total minutes in sessions whose main activity was listening.
+
+derived_dimensions:
+  - name: activity_month
+    description: Calendar month of the session, used to group sessions by month.
+    formula: DATE_TRUNC('month', session_date)::date
+
+golden_queries:
+  - name: monthly_activity_by_device
+    description: Active users and sessions per active user for each month of 2026, split by device. September 2026 only runs to the 24th
+    sql: |
+      SELECT DATE_TRUNC('month', s.session_date)::date AS activity_month,
+             u.device_type,
+             COUNT(DISTINCT s.user_id) AS active_users,
+             COUNT(*) AS sessions,
+             ROUND(COUNT(*)::numeric / COUNT(DISTINCT s.user_id), 2) AS sessions_per_active_user
+      FROM sessions s
+      JOIN users u ON u.user_id = s.user_id
+      WHERE s.session_date >= DATE '2026-01-01'
+        AND s.session_date < DATE '2026-09-25'
+      GROUP BY 1, 2
+      ORDER BY 1, 2;
+
+  - name: activity_mix
+    description: Sessions, active users, minutes and share of sessions by activity type in August 2026
+    sql: |
+      SELECT activity_type,
+             COUNT(*) AS sessions,
+             COUNT(DISTINCT user_id) AS active_users,
+             SUM(duration_minutes) AS minutes,
+             ROUND(COUNT(*)::numeric / SUM(COUNT(*)) OVER (), 4) AS session_share
+      FROM sessions
+      WHERE session_date >= DATE '2026-08-01'
+        AND session_date < DATE '2026-09-01'
+      GROUP BY activity_type
+      ORDER BY sessions DESC;
