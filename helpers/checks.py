@@ -4,6 +4,9 @@ from collections.abc import Iterable
 
 import pandas as pd
 
+# The last day of Beam's data. Every analysis treats it as "today", never the real date.
+DATA_END = "2026-09-24"
+
 
 def parts_sum_to_total(
     parts: Iterable[float], total: float, tolerance: float = 0.005
@@ -92,13 +95,14 @@ def date_boundaries(df: pd.DataFrame, col: str, freq: str = "M") -> dict:
     }
 
 
-def matured_only(df: pd.DataFrame, end_col: str, as_of=None) -> dict:
-    """Return only the rows whose window has closed by `as_of` (today by default).
+def matured_only(df: pd.DataFrame, end_col: str, as_of=DATA_END) -> dict:
+    """Return only the rows whose window has closed by `as_of` (the last day of data by default).
 
     Use it for trials or periods still running, whose outcome is not known yet.
     """
-    as_of = pd.Timestamp(as_of) if as_of is not None else pd.Timestamp.today()
-    ends = pd.to_datetime(df[end_col])
+    as_of = pd.Timestamp(as_of)
+    # Compare on dates, so a window that closes during the last day still counts as closed.
+    ends = pd.to_datetime(df[end_col]).dt.normalize()
     kept = df[ends <= as_of]
     dropped = len(df) - len(kept)
     return {

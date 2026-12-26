@@ -46,7 +46,7 @@ Check each of these against the queries and the script, not against their commen
 - **Joins.** Does any join multiply rows? For every SQL join not already checked, compare the row count before and after it. For a pandas merge, run `join_fan_out`.
 - **Grain.** Is each table at the grain the script assumes (one row per user, per subscription, per day)? A count of rows is not a count of users.
 - **Denominators.** Is every rate divided by the right base? Free plans out of churn, only matured trials in conversion, only users who could have done the thing.
-- **Date boundaries.** Are open periods left out? Check that the queries stop event dates at `< DATE '2026-09-25'` and never use `NOW()` or `CURRENT_DATE`, and that open trials are left out of any outcome. Run `date_boundaries` on the first and last dates of each period column. If a script uses `matured_only`, check that it is called with `as_of="2026-09-24"`; without it the helper uses the real date and counts open trials as closed.
+- **Date boundaries.** Are open periods left out? Check that the queries stop event dates at `< DATE '2026-09-25'` and never use `NOW()` or `CURRENT_DATE`, and that open trials are left out of any outcome. Run `date_boundaries` on the first and last dates of each period column. If a script uses `matured_only`, check that `as_of` is left at its default or set to 2026-09-24 or earlier; a later date counts open trials as closed.
 - **Filters.** Does each filter keep what the frame asked for and drop what the quirks say to drop (future start dates, scheduled ends, free plans)? Do segments add back to the total (`parts_sum_to_total`)?
 
 ## Act 5: Check the reasoning
