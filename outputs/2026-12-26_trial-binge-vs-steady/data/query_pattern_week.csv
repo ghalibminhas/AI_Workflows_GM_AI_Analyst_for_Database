@@ -1,0 +1,29 @@
+pattern,week_sessions,canceled_in_week,trials,converted,sessions,day1_sessions,active_days
+binge then quiet,05-09,false,27,3,221,151,86
+binge then quiet,05-09,true,21,0,154,120,49
+binge then quiet,10-14,false,45,11,541,348,194
+binge then quiet,10-14,true,15,0,178,137,48
+binge then quiet,15-19,false,32,4,533,363,148
+binge then quiet,15-19,true,10,0,169,129,36
+binge then quiet,20-29,false,29,5,684,426,168
+binge then quiet,20-29,true,13,0,300,221,52
+binge then quiet,30+,false,16,5,649,394,104
+binge then quiet,30+,true,4,0,163,130,18
+other,00-04,false,148,9,371,106,289
+other,00-04,true,76,0,181,72,133
+other,05-09,false,119,20,728,193,417
+other,05-09,true,40,0,242,74,129
+other,10-14,false,12,4,138,28,47
+other,10-14,true,7,0,81,21,26
+other,15-19,false,2,0,32,14,8
+other,15-19,true,4,0,69,21,16
+other,20-29,false,1,0,20,6,4
+other,20-29,true,2,0,51,22,8
+steady,05-09,false,77,31,589,112,402
+steady,05-09,true,5,0,41,8,25
+steady,10-14,false,149,102,1792,376,881
+steady,10-14,true,6,0,68,18,32
+steady,15-19,false,160,133,2719,501,1016
+steady,15-19,true,1,0,17,6,5
+steady,20-29,false,268,243,6512,1091,1824
+steady,30+,false,264,258,11008,1843,1832

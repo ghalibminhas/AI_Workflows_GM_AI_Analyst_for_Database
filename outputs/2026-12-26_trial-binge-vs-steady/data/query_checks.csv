@@ -1,0 +1,2 @@
+all_trials,trials_left_out_open,trials_kept,converted_kept,kept_without_outcome,users_kept,rows_after_sessions_join,rows_after_users_join,sessions_in_join,sessions_direct,earliest_cancel_trial_day,first_start,last_start
+2073,520,1553,828,0,1553,1553,1553,28251,28251,5,2026-08-01,2026-09-10

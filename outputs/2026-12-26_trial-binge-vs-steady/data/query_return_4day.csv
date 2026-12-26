@@ -1,0 +1,13 @@
+day1_use,later_days_active_2_to_4,trials,converted
+heavy (5+),0,15,1
+heavy (5+),1,67,12
+heavy (5+),2,136,40
+heavy (5+),3,340,259
+light (1-4),0,50,5
+light (1-4),1,90,13
+light (1-4),2,185,61
+light (1-4),3,478,396
+none,0,31,1
+none,1,59,3
+none,2,55,12
+none,3,47,25

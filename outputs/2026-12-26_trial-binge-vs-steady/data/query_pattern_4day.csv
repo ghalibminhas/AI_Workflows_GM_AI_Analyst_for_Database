@@ -1,0 +1,13 @@
+pattern,sessions_4d,trials,converted,sessions,day1_sessions,active_days
+binge then quiet,05-09,88,16,671,517,208
+binge then quiet,10-14,91,26,1083,789,273
+binge then quiet,15-19,59,20,1000,725,193
+binge then quiet,20+,57,21,1526,1160,207
+other,00-04,250,26,520,218,329
+other,05-09,34,7,186,53,68
+other,10-14,1,1,10,0,2
+steady,00-04,65,8,241,70,198
+steady,05-09,281,149,1954,539,981
+steady,10-14,269,230,3202,808,1043
+steady,15-19,166,144,2820,742,654
+steady,20+,192,180,5125,1310,768

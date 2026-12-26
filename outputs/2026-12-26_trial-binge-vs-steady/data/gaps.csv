@@ -1,0 +1,6 @@
+comparison,binge_trials,steady_trials,binge_pct,steady_pct,gap_pp,low_pp,high_pp
+"first week, all trials",212,930,13.21,82.47,69.27,64.09,74.44
+"first week, still in trial after day 7",149,918,18.79,83.55,64.76,58.04,71.47
+"first week, still in trial after day 7, same number of sessions",149,918,18.79,73.96,55.17,48.16,62.19
+"days 1 to 4, all trials",295,973,28.14,73.07,44.94,39.1,50.78
+"days 1 to 4, all trials, same number of sessions",295,908,28.14,77.66,49.52,43.87,55.17

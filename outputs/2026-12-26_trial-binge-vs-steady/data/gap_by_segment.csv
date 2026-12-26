@@ -1,0 +1,10 @@
+segment,value,binge_trials,steady_trials,binge_pct,steady_pct,gap_pp,low_pp,high_pp
+country,EU,38,177,10.53,81.92,71.39,60.11,82.68
+country,India,41,183,14.63,77.05,62.42,50.0,74.83
+country,Rest,52,184,13.46,79.35,65.89,54.92,76.85
+country,US,81,386,13.58,86.79,73.21,65.02,81.4
+device_type,Android,80,321,11.25,82.87,71.62,63.56,79.67
+device_type,Web,60,305,8.33,76.39,68.06,59.6,76.52
+device_type,iOS,72,304,19.44,88.16,68.71,58.88,78.55
+start_month,2026-08,161,702,14.29,82.62,68.34,62.25,74.42
+start_month,2026-09,51,228,9.8,82.02,72.21,62.65,81.78

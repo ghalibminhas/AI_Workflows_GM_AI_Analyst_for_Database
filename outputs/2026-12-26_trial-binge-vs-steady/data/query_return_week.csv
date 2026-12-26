@@ -1,0 +1,39 @@
+day1_use,later_days_active_2_to_7,canceled_in_week,trials,converted
+heavy (5+),0,false,3,0
+heavy (5+),0,true,4,0
+heavy (5+),1,false,4,0
+heavy (5+),1,true,15,0
+heavy (5+),2,false,21,1
+heavy (5+),2,true,20,0
+heavy (5+),3,false,45,5
+heavy (5+),3,true,20,0
+heavy (5+),4,false,63,23
+heavy (5+),4,true,9,0
+heavy (5+),5,false,88,48
+heavy (5+),5,true,2,0
+heavy (5+),6,false,264,235
+light (1-4),0,false,15,1
+light (1-4),0,true,16,0
+light (1-4),1,false,28,3
+light (1-4),1,true,18,0
+light (1-4),2,false,57,5
+light (1-4),2,true,28,0
+light (1-4),3,false,57,13
+light (1-4),3,true,21,0
+light (1-4),4,false,83,30
+light (1-4),4,true,9,0
+light (1-4),5,false,145,114
+light (1-4),5,true,2,0
+light (1-4),6,false,324,309
+none,0,false,12,0
+none,0,true,7,0
+none,1,false,26,1
+none,1,true,9,0
+none,2,false,23,2
+none,2,true,13,0
+none,3,false,33,2
+none,3,true,10,0
+none,4,false,24,6
+none,4,true,1,0
+none,5,false,19,15
+none,6,false,15,15

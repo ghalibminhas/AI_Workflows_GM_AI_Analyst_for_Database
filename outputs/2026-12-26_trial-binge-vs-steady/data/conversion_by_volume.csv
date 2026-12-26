@@ -1,0 +1,16 @@
+pattern,week_sessions,trials,converted,conversion_pct
+binge then quiet,05-09,27,3,11.11
+binge then quiet,10-14,45,11,24.44
+binge then quiet,15-19,32,4,12.5
+binge then quiet,20-29,29,5,17.24
+binge then quiet,30+,16,5,31.25
+other,00-04,148,9,6.08
+other,05-09,119,20,16.81
+other,10-14,12,4,33.33
+other,15-19,2,0,0.0
+other,20-29,1,0,0.0
+steady,05-09,77,31,40.26
+steady,10-14,149,102,68.46
+steady,15-19,160,133,83.12
+steady,20-29,268,243,90.67
+steady,30+,264,258,97.73

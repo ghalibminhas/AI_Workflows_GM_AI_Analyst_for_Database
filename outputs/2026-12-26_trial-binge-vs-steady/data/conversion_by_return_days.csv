@@ -1,0 +1,13 @@
+day1_use,later_days_active_2_to_4,trials,converted,conversion_pct
+heavy (5+),0,15,1,6.67
+heavy (5+),1,67,12,17.91
+heavy (5+),2,136,40,29.41
+heavy (5+),3,340,259,76.18
+light (1-4),0,50,5,10.0
+light (1-4),1,90,13,14.44
+light (1-4),2,185,61,32.97
+light (1-4),3,478,396,82.85
+none,0,31,1,3.23
+none,1,59,3,5.08
+none,2,55,12,21.82
+none,3,47,25,53.19

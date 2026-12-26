@@ -1,0 +1,4 @@
+pattern,trials,converted,sessions,day1_sessions,active_days,conversion_pct,share_of_trials_pct,avg_active_days,avg_sessions,day1_share_pct
+binge then quiet,212,28,3592,2419,903,13.21,13.65,4.26,16.94,67.34
+other,411,33,1913,557,1077,8.03,26.46,2.62,4.65,29.12
+steady,930,767,22746,3955,6017,82.47,59.88,6.47,24.46,17.39

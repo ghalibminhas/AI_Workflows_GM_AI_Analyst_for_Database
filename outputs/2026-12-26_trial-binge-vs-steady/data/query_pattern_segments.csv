@@ -1,0 +1,73 @@
+pattern,country,device_type,start_month,trials,converted
+binge then quiet,EU,Android,2026-08,10,1
+binge then quiet,EU,Android,2026-09,3,0
+binge then quiet,EU,iOS,2026-08,8,2
+binge then quiet,EU,iOS,2026-09,4,1
+binge then quiet,EU,Web,2026-08,7,0
+binge then quiet,EU,Web,2026-09,6,0
+binge then quiet,India,Android,2026-08,13,1
+binge then quiet,India,Android,2026-09,1,0
+binge then quiet,India,iOS,2026-08,8,2
+binge then quiet,India,iOS,2026-09,4,1
+binge then quiet,India,Web,2026-08,13,2
+binge then quiet,India,Web,2026-09,2,0
+binge then quiet,Rest,Android,2026-08,15,2
+binge then quiet,Rest,Android,2026-09,4,0
+binge then quiet,Rest,iOS,2026-08,10,2
+binge then quiet,Rest,iOS,2026-09,11,1
+binge then quiet,Rest,Web,2026-08,9,2
+binge then quiet,Rest,Web,2026-09,3,0
+binge then quiet,US,Android,2026-08,28,4
+binge then quiet,US,Android,2026-09,6,1
+binge then quiet,US,iOS,2026-08,23,4
+binge then quiet,US,iOS,2026-09,4,1
+binge then quiet,US,Web,2026-08,17,1
+binge then quiet,US,Web,2026-09,3,0
+other,EU,Android,2026-08,29,1
+other,EU,Android,2026-09,4,1
+other,EU,iOS,2026-08,25,1
+other,EU,iOS,2026-09,2,0
+other,EU,Web,2026-08,24,1
+other,EU,Web,2026-09,7,0
+other,India,Android,2026-08,16,1
+other,India,Android,2026-09,7,1
+other,India,iOS,2026-08,21,2
+other,India,iOS,2026-09,5,0
+other,India,Web,2026-08,20,0
+other,India,Web,2026-09,5,0
+other,Rest,Android,2026-08,20,2
+other,Rest,Android,2026-09,2,1
+other,Rest,iOS,2026-08,17,2
+other,Rest,iOS,2026-09,11,1
+other,Rest,Web,2026-08,17,2
+other,Rest,Web,2026-09,8,1
+other,US,Android,2026-08,32,2
+other,US,Android,2026-09,15,3
+other,US,iOS,2026-08,49,8
+other,US,iOS,2026-09,12,0
+other,US,Web,2026-08,47,2
+other,US,Web,2026-09,16,1
+steady,EU,Android,2026-08,58,45
+steady,EU,Android,2026-09,5,5
+steady,EU,iOS,2026-08,34,31
+steady,EU,iOS,2026-09,20,18
+steady,EU,Web,2026-08,40,33
+steady,EU,Web,2026-09,20,13
+steady,India,Android,2026-08,38,29
+steady,India,Android,2026-09,26,20
+steady,India,iOS,2026-08,50,42
+steady,India,iOS,2026-09,10,8
+steady,India,Web,2026-08,45,32
+steady,India,Web,2026-09,14,10
+steady,Rest,Android,2026-08,50,40
+steady,Rest,Android,2026-09,17,16
+steady,Rest,iOS,2026-08,48,41
+steady,Rest,iOS,2026-09,16,12
+steady,Rest,Web,2026-08,40,27
+steady,Rest,Web,2026-09,13,10
+steady,US,Android,2026-08,95,82
+steady,US,Android,2026-09,32,29
+steady,US,iOS,2026-08,105,96
+steady,US,iOS,2026-09,21,20
+steady,US,Web,2026-08,99,82
+steady,US,Web,2026-09,34,26
